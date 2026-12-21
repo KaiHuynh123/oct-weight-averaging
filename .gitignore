@@ -1,0 +1,23 @@
+# Kết quả, dữ liệu và trọng số: không đưa lên git
+runs/
+build/
+so-sanh/
+*.pt
+*.pth
+*.npy
+
+# Ứng dụng: mô hình đã đóng gói, ảnh mẫu, ảnh kiểm tra, ảnh chụp màn hình
+code/app/mo-hinh/
+code/app/anh-mau/
+code/app/anh-kiem-tra/
+code/app/anh-chup/
+
+# Thông tin tài khoản
+code/tools/settings.json
+kaggle.json
+.env
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc

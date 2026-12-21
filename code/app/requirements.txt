@@ -1,0 +1,9 @@
+# Dùng cùng môi trường với phần thực nghiệm: torch 2.0.1, torchvision 0.15.2, numpy 1.26.4 (cài sẵn trong Python hệ thống)
+# python -m venv --system-site-packages D:\venvs\oct-app
+gradio>=5.50,<6
+opencv-python
+PyMuPDF
+pillow
+pandas
+scipy
+scikit-learn
